@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite the paper below."
+title: "Explicit Runge-Kutta methods of order p need Theta(p^{3/2}) stages, Lean 4 formalization"
+authors:
+  - family-names: Moenius
+    given-names: Marlon
+license: Apache-2.0
+date-released: 2026-12-06
+keywords: [Runge-Kutta, order conditions, OEIS A187102, Lean 4, Mathlib, formal verification]
+preferred-citation:
+  type: article
+  title: "Explicit Runge-Kutta methods of order p need Theta(p^{3/2}) stages"
+  authors:
+    - family-names: Moenius
+      given-names: Marlon
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.24887326
+  url: "https://doi.org/10.5281/zenodo.24887326"
